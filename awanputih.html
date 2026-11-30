@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awan Putih Foundation - Yayasan Awan Putih Peduli | awanputihpeduli.com</title>
+    <meta name="description" content="Official profile and donation portal of Awan Putih Foundation (Yayasan Awan Putih Peduli), an officially legalized social & humanitarian foundation in Indonesia.">
+    <link rel="canonical" href="https://awanputihpeduli.com/">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#243282',
+                            900: '#1B266B',
+                            950: '#12194A',
+                        },
+                        skybrand: {
+                            400: '#38BDF8',
+                            500: '#0EA5E9',
+                            600: '#0284C7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background-color: #1B266B;
+            background-image: radial-gradient(circle at 85% 20%, rgba(56, 189, 248, 0.18) 0%, transparent 45%),
+                              radial-gradient(circle at 15% 80%, rgba(56, 189, 248, 0.12) 0%, transparent 40%);
+        }
+        .photo-placeholder {
+            background-image: repeating-linear-gradient(
+                -45deg,
+                rgba(255, 255, 255, 0.03),
+                rgba(255, 255, 255, 0.03) 10px,
+                rgba(255, 255, 255, 0.07) 10px,
+                rgba(255, 255, 255, 0.07) 20px
+            );
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-skybrand-500 selection:text-white">
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 bg-navy-900/95 backdrop-blur-md border-b border-white/10 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Area -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <!-- GANTI SRC DENGAN FILE LOGO ASLI: images/logo.png -->
+                    <div class="w-11 h-11 rounded-xl bg-white flex items-center justify-center overflow-hidden shadow-md group-hover:scale-105 transition">
+                        <img src="images/logo.png" alt="Logo Awan Putih" class="w-full h-full object-contain p-1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full items-center justify-center text-navy-900 font-extrabold text-lg">AP</div>
+                    </div>
+                    <div>
+                        <span class="font-extrabold text-lg tracking-tight block leading-none">Awan Putih</span>
+                        <span class="text-[11px] font-semibold tracking-[0.2em] text-skybrand-400 uppercase">Foundation</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-200">
+                    <a href="#about" class="hover:text-skybrand-400 transition">About & Values</a>
+                    <a href="#vision" class="hover:text-skybrand-400 transition">Vision & Mission</a>
+                    <a href="#programs" class="hover:text-skybrand-400 transition">Programs</a>
+                    <a href="#legality" class="hover:text-skybrand-400 transition">Legality & Team</a>
+                    <a href="#gallery" class="hover:text-skybrand-400 transition">Documentation</a>
+                    <a href="#donate" class="bg-skybrand-500 hover:bg-skybrand-400 text-white font-bold px-5 py-2.5 rounded-full shadow-lg shadow-skybrand-500/30 transition transform hover:-translate-y-0.5">
+                        Donate Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-200 hover:bg-white/10">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-950 border-b border-white/10 px-4 pt-2 pb-6 space-y-3 text-sm">
+            <a href="#about" class="block py-2 text-slate-200 hover:text-skybrand-400">About & Values</a>
+            <a href="#vision" class="block py-2 text-slate-200 hover:text-skybrand-400">Vision & Mission</a>
+            <a href="#programs" class="block py-2 text-slate-200 hover:text-skybrand-400">Programs</a>
+            <a href="#legality" class="block py-2 text-slate-200 hover:text-skybrand-400">Legality & Team</a>
+            <a href="#gallery" class="block py-2 text-slate-200 hover:text-skybrand-400">Documentation</a>
+            <a href="#donate" class="block text-center bg-skybrand-500 text-white font-bold py-3 rounded-xl mt-2">Donate Now</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (Slide 1) -->
+    <section id="home" class="hero-pattern text-white pt-32 pb-20 lg:pt-40 lg:pb-28 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-skybrand-400 text-xs font-bold tracking-wider uppercase">
+                        <span class="w-2 h-2 rounded-full bg-skybrand-400 animate-pulse"></span>
+                        Yayasan Awan Putih Peduli • 2026
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]">
+                        Awan Putih <span class="text-skybrand-400 block sm:inline">Foundation</span>
+                    </h1>
+                    <blockquote class="text-xl sm:text-2xl text-slate-200 font-medium italic border-l-4 border-skybrand-400 pl-5 py-1">
+                        "To be an extension of loving hands to restore the lives of others."
+                    </blockquote>
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        A service-oriented social foundation officially legalized by the State of Indonesia, dedicated to reaching and empowering those living in poverty and below the poverty line.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#donate" class="bg-skybrand-500 hover:bg-skybrand-400 text-white font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-skybrand-500/25 transition flex items-center gap-2">
+                            <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+                            Support Our Mission
+                        </a>
+                        <a href="#programs" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-7 py-3.5 rounded-xl transition">
+                            Explore Programs
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Photo Slot -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden border-2 border-white/15 shadow-2xl bg-navy-800/60 aspect-[4/3] group">
+                        <!-- GANTI SRC DENGAN FOTO UTAMA KEGIATAN YAYASAN: images/hero-photo.jpg -->
+                        <img src="images/hero-photo.jpg" alt="Awan Putih Foundation Activity" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full flex-col items-center justify-center p-8 text-center photo-placeholder">
+                            <div class="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mb-3 text-skybrand-400">
+                                <i data-lucide="image-plus" class="w-8 h-8"></i>
+                            </div>
+                            <p class="font-bold text-white text-sm">Slot Foto Utama (Hero)</p>
+                            <p class="text-xs text-slate-300 mt-1">Simpan foto di <code class="text-skybrand-400">images/hero-photo.jpg</code></p>
+                        </div>
+                        <div class="absolute bottom-4 left-4 right-4 bg-navy-950/85 backdrop-blur-md px-4 py-3 rounded-2xl border border-white/10 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-skybrand-400 font-bold uppercase tracking-wider">Legal Status</p>
+                                <p class="text-xs text-white font-medium">SK KEMENKUMHAM RI NO. AHU-0008202.AH.01.04 TAHUN 2026</p>
+                            </div>
+                            <i data-lucide="shield-check" class="w-6 h-6 text-skybrand-400 shrink-0"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT & PHILOSOPHY SECTION (Slide 2) -->
+    <section id="about" class="py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <!-- About Text -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-skybrand-600 font-bold text-xs uppercase tracking-[0.2em]">01 • About Us</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900">About Awan Putih Foundation</h2>
+                    <p class="text-slate-600 leading-relaxed text-base sm:text-lg">
+                        <strong>Awan Putih Foundation (Yayasan Awan Putih Peduli)</strong> is a service-oriented social foundation officially legalized by the State of Indonesia under the Decree of the Ministry of Law and Human Rights (<strong>SK KEMENKUMHAM RI NO. AHU-0008202.AH.01.04 TAHUN 2026</strong>).
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Born from a heartfelt calling to serve others, the couple <strong>Ari & Tabita</strong> established this foundation to reach more people in need—those living in poverty and below the poverty line.
+                    </p>
+
+                    <!-- Key Highlights Grid -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                            <p class="text-[11px] font-bold text-skybrand-600 uppercase tracking-wider">Founded</p>
+                            <p class="text-lg font-extrabold text-navy-900 mt-1">2026</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                            <p class="text-[11px] font-bold text-skybrand-600 uppercase tracking-wider">Founders</p>
+                            <p class="text-lg font-extrabold text-navy-900 mt-1">Ari & Tabita</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                            <p class="text-[11px] font-bold text-skybrand-600 uppercase tracking-wider">Legal Status</p>
+                            <p class="text-sm font-extrabold text-navy-900 mt-1">Official Legal Entity</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                            <p class="text-[11px] font-bold text-skybrand-600 uppercase tracking-wider">Focus</p>
+                            <p class="text-sm font-extrabold text-navy-900 mt-1">Social & Humanitarian</p>
+                        </div>
+                    </div>
+
+                    <!-- Slot Foto Keluarga Founders (Seperti pada Halaman 01 PDF) -->
+                    <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-md bg-slate-100 aspect-[16/9]">
+                        <!-- GANTI SRC DENGAN FOTO KELUARGA FOUNDERS: images/founders-family.jpg -->
+                        <img src="images/founders-family.jpg" alt="Ari, Tabita, and Family - Awan Putih Foundation Founders" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-slate-50">
+                            <div class="w-14 h-14 rounded-2xl bg-navy-900/10 text-navy-900 flex items-center justify-center mb-3">
+                                <i data-lucide="users" class="w-7 h-7"></i>
+                            </div>
+                            <p class="font-bold text-navy-900 text-sm">Slot Foto Keluarga Founders (Ari & Tabita)</p>
+                            <p class="text-xs text-slate-500 mt-1">Simpan foto di <code class="text-skybrand-600 font-semibold">images/founders-family.jpg</code></p>
+                        </div>
+                    </div>
+
+                    <!-- Foundation Values -->
+                    <div class="pt-4 space-y-4">
+                        <h3 class="text-xl font-bold text-navy-900">Foundation Values</h3>
+                        <div class="grid sm:grid-cols-3 gap-4">
+                            <div class="p-5 rounded-2xl bg-navy-900 text-white space-y-2">
+                                <div class="w-10 h-10 rounded-xl bg-skybrand-500/20 text-skybrand-400 flex items-center justify-center">
+                                    <i data-lucide="scale" class="w-5 h-5"></i>
+                                </div>
+                                <h4 class="font-bold text-base">Integrity</h4>
+                                <p class="text-xs text-slate-300 leading-relaxed">Managing all aid with honesty and transparency.</p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-navy-900 text-white space-y-2">
+                                <div class="w-10 h-10 rounded-xl bg-skybrand-500/20 text-skybrand-400 flex items-center justify-center">
+                                    <i data-lucide="heart" class="w-5 h-5"></i>
+                                </div>
+                                <h4 class="font-bold text-base">Compassion</h4>
+                                <p class="text-xs text-slate-300 leading-relaxed">Attuned to the needs of fellow human beings who require assistance.</p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-navy-900 text-white space-y-2">
+                                <div class="w-10 h-10 rounded-xl bg-skybrand-500/20 text-skybrand-400 flex items-center justify-center">
+                                    <i data-lucide="hand-heart" class="w-5 h-5"></i>
+                                </div>
+                                <h4 class="font-bold text-base">Service</h4>
+                                <p class="text-xs text-slate-300 leading-relaxed">Serving wholeheartedly without expecting anything in return.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo Philosophy Card -->
+                <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-3xl p-8 space-y-6 shadow-sm">
+                    <span class="text-skybrand-600 font-bold text-xs uppercase tracking-[0.2em]">02 • Philosophy</span>
+                    <h3 class="text-2xl font-extrabold text-navy-900">Logo Philosophy</h3>
+
+                    <!-- Slot Foto Logo Besar -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col items-center justify-center text-center">
+                        <img src="images/logo.png" alt="Awan Putih Foundation Logo" class="h-28 object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden flex-col items-center py-4 text-slate-400">
+                            <i data-lucide="image" class="w-10 h-10 mb-2 text-navy-900"></i>
+                            <span class="text-xs font-semibold text-navy-900">Slot Logo Yayasan</span>
+                            <span class="text-[11px]">Letakkan file di <code>images/logo.png</code></span>
+                        </div>
+                    </div>
+
+                    <blockquote class="bg-navy-900 text-white p-5 rounded-2xl text-sm italic leading-relaxed">
+                        "Use the hook given through us to catch fish, so that you may flourish in developing your talents."
+                    </blockquote>
+
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-4 p-3.5 bg-white rounded-xl border border-slate-200/80">
+                            <div class="w-10 h-10 rounded-lg bg-skybrand-50 text-skybrand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="bird" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Dove</h4>
+                                <p class="text-xs text-slate-600">Peace & freedom</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-3.5 bg-white rounded-xl border border-slate-200/80">
+                            <div class="w-10 h-10 rounded-lg bg-skybrand-50 text-skybrand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="anchor" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Hook</h4>
+                                <p class="text-xs text-slate-600">Self-empowerment</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-3.5 bg-white rounded-xl border border-slate-200/80">
+                            <div class="w-10 h-10 rounded-lg bg-skybrand-50 text-skybrand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="wheat" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Wheat</h4>
+                                <p class="text-xs text-slate-600">Fruitfulness & blessing</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VISION & MISSION SECTION (Slide 3 Left) -->
+    <section id="vision" class="py-20 bg-navy-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="text-skybrand-400 font-bold text-xs uppercase tracking-[0.2em]">03 • Direction</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold">Vision & Mission</h2>
+                    <div class="p-7 rounded-3xl bg-white/10 border border-white/15 backdrop-blur-sm space-y-3">
+                        <div class="inline-flex items-center gap-2 text-skybrand-400 font-bold text-xs uppercase tracking-wider">
+                            <i data-lucide="eye" class="w-4 h-4"></i> Our Vision
+                        </div>
+                        <p class="text-lg sm:text-xl font-semibold leading-relaxed text-white">
+                            "To be an extension of God's hands of love to bless and restore the lives of the underprivileged in Indonesia."
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+                    <div class="p-6 rounded-2xl bg-navy-800/80 border border-white/10 space-y-3">
+                        <span class="text-2xl font-extrabold text-skybrand-400">01</span>
+                        <p class="text-sm text-slate-200 leading-relaxed">
+                            Distributing aid to fulfill the basic needs of the poor and vulnerable.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-navy-800/80 border border-white/10 space-y-3">
+                        <span class="text-2xl font-extrabold text-skybrand-400">02</span>
+                        <p class="text-sm text-slate-200 leading-relaxed">
+                            Conducting training and capacity-building programs for the community.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-navy-800/80 border border-white/10 space-y-3">
+                        <span class="text-2xl font-extrabold text-skybrand-400">03</span>
+                        <p class="text-sm text-slate-200 leading-relaxed">
+                            Managing all donations with integrity, honesty, and transparency toward all stakeholders.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-navy-800/80 border border-white/10 space-y-3">
+                        <span class="text-2xl font-extrabold text-skybrand-400">04</span>
+                        <p class="text-sm text-slate-200 leading-relaxed">
+                            Staying sensitive to the needs of others and providing real solutions in communities in need.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR PROGRAMS SECTION (Slide 3 Right) -->
+    <section id="programs" class="py-20 lg:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <span class="text-skybrand-600 font-bold text-xs uppercase tracking-[0.2em]">04 • Program Unggulan</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Our Core Programs</h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Six focused humanitarian and empowerment initiatives designed to create lasting restoration.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Program 1 -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-skybrand-400 flex items-center justify-center">
+                        <i data-lucide="home" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900">Shelter & Orphanage</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Caring for and supporting orphans as well as children living below the poverty line.
+                    </p>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-skybrand-400 flex items-center justify-center">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900">Elderly Assistance</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Providing aid and support for solitary elderly individuals through nursing homes.
+                    </p>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-skybrand-400 flex items-center justify-center">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900">Scholarships & Education</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Educational scholarships, non-formal learning support, and skill training for underprivileged children.
+                    </p>
+                </div>
+
+                <!-- Program 4 -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-skybrand-400 flex items-center justify-center">
+                        <i data-lucide="briefcase" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900">Economic Empowerment</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Business aid and training for low-income communities, street vendors, and the homeless.
+                    </p>
+                </div>
+
+                <!-- Program 5 -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-skybrand-400 flex items-center justify-center">
+                        <i data-lucide="package-open" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900">Social Aid</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Distributing staple food packages, shoes, and basic necessities to families in need.
+                    </p>
+                </div>
+
+                <!-- Program 6 -->
+                <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 space-y-4">
+                    <div class="w-12 h-12 rounded-2xl bg-navy-900 text-skybrand-400 flex items-center justify-center">
+                        <i data-lucide="stethoscope" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900">Specialized Care</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Providing prayer support and medical treatment assistance for impoverished families coping with illnesses or intellectual disabilities.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEGALITY & FOUNDERS/TEAM SECTION (Slide 4 - Halaman 05 & 06 PDF) -->
+    <section id="legality" class="py-20 lg:py-24 bg-white border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+            
+            <!-- Part A: Legality (Halaman 05 PDF) -->
+            <div class="space-y-8">
+                <div class="max-w-2xl space-y-2">
+                    <span class="text-skybrand-600 font-bold text-xs uppercase tracking-[0.2em]">05 • Legality</span>
+                    <h2 class="text-3xl font-extrabold text-navy-900">Official Legal Documents</h2>
+                </div>
+
+                <!-- 3 Kartu Dokumen Legal -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- 1 -->
+                    <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+                        <span class="inline-flex w-9 h-9 rounded-xl bg-navy-900 text-white font-bold text-sm items-center justify-center">1</span>
+                        <h3 class="font-bold text-navy-900 text-lg">Ministry of Law and Human Rights Decree</h3>
+                        <p class="text-xs font-bold text-skybrand-600 leading-relaxed">
+                            SK KEMENKUMHAM RI NO. AHU-0008202.AH.01.04 TAHUN 2026
+                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Official legal entity ratification of Yayasan Awan Putih Peduli by the Ministry of Law and Human Rights of the Republic of Indonesia.
+                        </p>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+                        <span class="inline-flex w-9 h-9 rounded-xl bg-navy-900 text-white font-bold text-sm items-center justify-center">2</span>
+                        <h3 class="font-bold text-navy-900 text-lg">Deed of Establishment</h3>
+                        <p class="text-xs font-bold text-skybrand-600">
+                            Drafted before a licensed Notary Public
+                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Outlining the foundation's articles of association, objectives, structure, and organizational governance.
+                        </p>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+                        <span class="inline-flex w-9 h-9 rounded-xl bg-navy-900 text-white font-bold text-sm items-center justify-center">3</span>
+                        <h3 class="font-bold text-navy-900 text-lg">Official Foundation Name</h3>
+                        <p class="text-sm font-bold text-skybrand-600">
+                            Yayasan Awan Putih Peduli
+                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Publicly known as: Awan Putih Foundation / Bright Futures Foundation.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Guaranteed Legality Banner (Sesuai Halaman 05 PDF) -->
+                <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center gap-5 shadow-lg">
+                    <div class="w-12 h-12 rounded-full bg-skybrand-400 text-navy-950 flex items-center justify-center shrink-0">
+                        <i data-lucide="check" class="w-7 h-7 stroke-[3]"></i>
+                    </div>
+                    <div class="space-y-1">
+                        <h3 class="text-xl font-extrabold text-white">Guaranteed Legality</h3>
+                        <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+                            Awan Putih Foundation is an officially licensed foundation recognized by the law of the Republic of Indonesia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part B: Founders & Team (Sesuai Halaman 06 PDF) -->
+            <div class="bg-navy-900 text-white rounded-[2rem] p-8 sm:p-12 shadow-xl space-y-10 relative overflow-hidden">
+                <div>
+                    <span class="text-skybrand-400 font-bold text-xs uppercase tracking-[0.2em]">06 • Awan Putih Foundation</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-1">Founders & Team</h2>
+                    <div class="w-16 h-1.5 bg-skybrand-400 rounded-full mt-3"></div>
+                </div>
+
+                <!-- Founders Block -->
+                <div class="bg-navy-800/70 border border-white/10 rounded-3xl p-6 sm:p-8 space-y-6">
+                    <h3 class="text-xs font-extrabold uppercase tracking-[0.2em] text-skybrand-400">Founders</h3>
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <!-- Founder 1: Ari Kristianto -->
+                        <div class="bg-navy-900/90 border border-white/10 p-6 rounded-2xl flex flex-col items-center text-center space-y-3">
+                            <div class="w-24 h-24 rounded-full border-4 border-skybrand-400 overflow-hidden bg-navy-800 flex items-center justify-center shadow-md">
+                                <!-- GANTI SRC DENGAN FOTO PAK ARI: images/founder-ari.jpg -->
+                                <img src="images/founder-ari.jpg" alt="Ari Kristianto" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="hidden flex-col items-center text-center text-skybrand-400">
+                                    <i data-lucide="user" class="w-8 h-8"></i>
+                                    <span class="text-[9px] mt-0.5">founder-ari.jpg</span>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-extrabold text-white">Ari Kristianto</h4>
+                                <p class="text-skybrand-400 font-semibold text-sm">Co-Founder</p>
+                            </div>
+                        </div>
+
+                        <!-- Founder 2: Tabita Indah Cahyanti -->
+                        <div class="bg-navy-900/90 border border-white/10 p-6 rounded-2xl flex flex-col items-center text-center space-y-3">
+                            <div class="w-24 h-24 rounded-full border-4 border-skybrand-400 overflow-hidden bg-navy-800 flex items-center justify-center shadow-md">
+                                <!-- GANTI SRC DENGAN FOTO IBU TABITA: images/founder-tabita.jpg -->
+                                <img src="images/founder-tabita.jpg" alt="Tabita Indah Cahyanti" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="hidden flex-col items-center text-center text-skybrand-400">
+                                    <i data-lucide="user" class="w-8 h-8"></i>
+                                    <span class="text-[9px] mt-0.5">founder-tabita.jpg</span>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-extrabold text-white">Tabita Indah Cahyanti</h4>
+                                <p class="text-skybrand-400 font-semibold text-sm">Co-Founder</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organizational Structure Block -->
+                <div class="space-y-5">
+                    <h3 class="text-xs font-extrabold uppercase tracking-[0.2em] text-skybrand-400">Organizational Structure</h3>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="p-5 bg-navy-800/80 rounded-2xl border border-white/10">
+                            <p class="font-bold text-white text-base">Advisory Board</p>
+                            <p class="text-xs text-slate-300 mt-1">Oversight & guidance</p>
+                        </div>
+                        <div class="p-5 bg-navy-800/80 rounded-2xl border border-white/10">
+                            <p class="font-bold text-white text-base">Head of Foundation</p>
+                            <p class="text-xs text-slate-300 mt-1">Organizational leadership</p>
+                        </div>
+                        <div class="p-5 bg-navy-800/80 rounded-2xl border border-white/10">
+                            <p class="font-bold text-white text-base">Secretary</p>
+                            <p class="text-xs text-slate-300 mt-1">Administration & documentation</p>
+                        </div>
+                        <div class="p-5 bg-navy-800/80 rounded-2xl border border-white/10">
+                            <p class="font-bold text-white text-base">Treasurer</p>
+                            <p class="text-xs text-slate-300 mt-1">Finance & accountability</p>
+                        </div>
+                        <div class="p-5 bg-navy-800/80 rounded-2xl border border-white/10">
+                            <p class="font-bold text-white text-base">Program Division</p>
+                            <p class="text-xs text-slate-300 mt-1">Field operations & program execution</p>
+                        </div>
+                        <div class="p-5 bg-navy-800/80 rounded-2xl border border-white/10">
+                            <p class="font-bold text-white text-base">Fundraising Division</p>
+                            <p class="text-xs text-slate-300 mt-1">Fundraising & partnership development</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROGRAM DOCUMENTATION / PHOTO GALLERY SECTION (Slide 5) -->
+    <section id="gallery" class="py-20 lg:py-24 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-skybrand-400 font-bold text-xs uppercase tracking-[0.2em]">07 • 08 Field Impact</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-1">Program Documentation</h2>
+                </div>
+                <p class="text-slate-300 text-sm max-w-md">
+                    Real moments of compassion, companionship, and direct assistance across communities in Central Java.
+                </p>
+            </div>
+
+            <!-- 4 Documentation Cards with Dedicated Photo Slots -->
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Doc 1: Orphanage and Shelter in Salatiga -->
+                <div class="bg-navy-800/80 border border-white/10 rounded-3xl overflow-hidden flex flex-col">
+                    <div class="aspect-[16/10] bg-navy-950 relative overflow-hidden">
+                        <!-- GANTI SRC DENGAN FOTO KEGIATAN SALATIGA: images/doc-salatiga.jpg -->
+                        <img src="images/doc-salatiga.jpg" alt="Orphanage and Shelter in Salatiga" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center photo-placeholder">
+                            <i data-lucide="camera" class="w-9 h-9 text-skybrand-400 mb-2"></i>
+                            <span class="text-sm font-bold">Slot Foto Dokumentasi 1</span>
+                            <span class="text-xs text-slate-400 mt-1">Simpan di <code class="text-skybrand-400">images/doc-salatiga.jpg</code></span>
+                        </div>
+                    </div>
+                    <div class="p-7 space-y-2 flex-1">
+                        <span class="text-xs font-bold text-skybrand-400 uppercase tracking-wider">Aid for Street & Shelter</span>
+                        <h3 class="text-xl font-bold">Orphanage and Shelter in Salatiga</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Aid provided to a shelter and orphanage in Salatiga. The shelter operates on minimal resources, relying heavily on income from selling cassava and gifts from benefactors.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Doc 2: Families with Intellectual & Physical Disabilities -->
+                <div class="bg-navy-800/80 border border-white/10 rounded-3xl overflow-hidden flex flex-col">
+                    <div class="aspect-[16/10] bg-navy-950 relative overflow-hidden">
+                        <!-- GANTI SRC DENGAN FOTO KEGIATAN DISABILITAS: images/doc-disabilities.jpg -->
+                        <img src="images/doc-disabilities.jpg" alt="Families with Intellectual & Physical Disabilities" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center photo-placeholder">
+                            <i data-lucide="camera" class="w-9 h-9 text-skybrand-400 mb-2"></i>
+                            <span class="text-sm font-bold">Slot Foto Dokumentasi 2</span>
+                            <span class="text-xs text-slate-400 mt-1">Simpan di <code class="text-skybrand-400">images/doc-disabilities.jpg</code></span>
+                        </div>
+                    </div>
+                    <div class="p-7 space-y-2 flex-1">
+                        <span class="text-xs font-bold text-skybrand-400 uppercase tracking-wider">Specialized Medical Support</span>
+                        <h3 class="text-xl font-bold">Families with Intellectual & Physical Disabilities</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Assistance provided to impoverished families dealing with intellectual disabilities and chronic illnesses. We offer medical support because we believe healing and restoration are fundamental human rights.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Doc 3: Waste Picker Families -->
+                <div class="bg-navy-800/80 border border-white/10 rounded-3xl overflow-hidden flex flex-col">
+                    <div class="aspect-[16/10] bg-navy-950 relative overflow-hidden">
+                        <!-- GANTI SRC DENGAN FOTO KEGIATAN PEMULUNG: images/doc-wastepicker.jpg -->
+                        <img src="images/doc-wastepicker.jpg" alt="Waste Picker Families" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center photo-placeholder">
+                            <i data-lucide="camera" class="w-9 h-9 text-skybrand-400 mb-2"></i>
+                            <span class="text-sm font-bold">Slot Foto Dokumentasi 3</span>
+                            <span class="text-xs text-slate-400 mt-1">Simpan di <code class="text-skybrand-400">images/doc-wastepicker.jpg</code></span>
+                        </div>
+                    </div>
+                    <div class="p-7 space-y-2 flex-1">
+                        <span class="text-xs font-bold text-skybrand-400 uppercase tracking-wider">Basic Needs & Education</span>
+                        <h3 class="text-xl font-bold">Waste Picker Families</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Distribution of shoes, staple foods, cash assistance, and waste management education for waste picker families.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Doc 4: Elderly Assistance -->
+                <div class="bg-navy-800/80 border border-white/10 rounded-3xl overflow-hidden flex flex-col">
+                    <div class="aspect-[16/10] bg-navy-950 relative overflow-hidden">
+                        <!-- GANTI SRC DENGAN FOTO KEGIATAN LANSIA: images/doc-elderly.jpg -->
+                        <img src="images/doc-elderly.jpg" alt="Elderly Assistance" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center photo-placeholder">
+                            <i data-lucide="camera" class="w-9 h-9 text-skybrand-400 mb-2"></i>
+                            <span class="text-sm font-bold">Slot Foto Dokumentasi 4</span>
+                            <span class="text-xs text-slate-400 mt-1">Simpan di <code class="text-skybrand-400">images/doc-elderly.jpg</code></span>
+                        </div>
+                    </div>
+                    <div class="p-7 space-y-2 flex-1">
+                        <span class="text-xs font-bold text-skybrand-400 uppercase tracking-wider">Companionship & Care</span>
+                        <h3 class="text-xl font-bold">Elderly Assistance</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Providing aid and companionship to elderly individuals living alone.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW TO DONATE & CONTACT SECTION (Slide 6) -->
+    <section id="donate" class="py-20 lg:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10">
+                
+                <!-- How to Donate -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-sm space-y-6">
+                    <div>
+                        <span class="text-skybrand-600 font-bold text-xs uppercase tracking-[0.2em]">09 • Partner With Us</span>
+                        <h2 class="text-3xl font-extrabold text-navy-900 mt-1">How to Donate</h2>
+                        <p class="text-slate-600 mt-2">
+                            Join Yayasan Awan Putih Peduli in becoming an extension of God's hands to bless others.
+                        </p>
+                    </div>
+
+                    <!-- Bank Transfer Highlight Box -->
+                    <div class="p-6 rounded-2xl bg-navy-900 text-white space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-skybrand-400">Bank Transfer (BRI)</span>
+                            <span class="text-xs bg-white/10 px-3 py-1 rounded-full">Official Account</span>
+                        </div>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div>
+                                <p id="rek-number" class="text-2xl sm:text-3xl font-extrabold tracking-wider">032701566566564</p>
+                                <p class="text-sm text-slate-300 font-medium mt-1">a.n. YAYASAN AWAN PUTIH PEDULI</p>
+                            </div>
+                            <button onclick="copyRekening()" class="bg-skybrand-500 hover:bg-skybrand-400 text-white font-bold px-4 py-2.5 rounded-xl text-sm flex items-center justify-center gap-2 transition shrink-0">
+                                <i data-lucide="copy" class="w-4 h-4"></i>
+                                <span id="copy-text">Copy Number</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Other Donation Methods -->
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+                            <div class="flex items-center gap-2 font-bold text-navy-900">
+                                <i data-lucide="building-2" class="w-5 h-5 text-skybrand-600"></i>
+                                Direct Donation
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Visit our foundation office in person to deliver donations.
+                            </p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+                            <div class="flex items-center gap-2 font-bold text-navy-900">
+                                <i data-lucide="gift" class="w-5 h-5 text-skybrand-600"></i>
+                                In-Kind Donations
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                Clothing, food, and other essential supplies are warmly welcomed.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Transparency Note -->
+                    <div class="p-4 rounded-2xl bg-skybrand-50 border border-skybrand-200 flex items-start gap-3">
+                        <i data-lucide="shield-check" class="w-6 h-6 text-skybrand-600 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-bold text-navy-900 text-sm">Transparency & Accountability</h4>
+                            <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">
+                                Every donation is managed with complete integrity and reported periodically to all donors and stakeholders.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Us Card (10 • Hubungi Kami) -->
+                <div class="lg:col-span-5 bg-navy-900 text-white rounded-[2rem] p-8 sm:p-10 shadow-xl flex flex-col justify-between space-y-8">
+                    <div class="space-y-6">
+                        <div>
+                            <span class="text-skybrand-400 font-bold text-xs uppercase tracking-[0.2em]">10 • HUBUNGI KAMI</span>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold mt-1">Contact Us</h2>
+                            <p class="text-slate-200 text-sm sm:text-base mt-2 leading-relaxed">
+                                Contact us for more information, partnership inquiries, or donation confirmation.
+                            </p>
+                        </div>
+
+                        <div class="space-y-3.5">
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/628112911181" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/85 hover:bg-navy-800 border border-white/15 transition group">
+                                <div class="w-12 h-12 rounded-xl bg-teal-500/20 border border-teal-400/20 text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition">
+                                    <i data-lucide="phone" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[11px] text-skybrand-400 font-extrabold uppercase tracking-wider">WHATSAPP</p>
+                                    <p class="font-extrabold text-lg text-white mt-0.5">+62 811–2911–181</p>
+                                </div>
+                            </a>
+
+                            <!-- Instagram -->
+                            <a href="https://instagram.com/awanputihfoundation" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/85 hover:bg-navy-800 border border-white/15 transition group">
+                                <div class="w-12 h-12 rounded-xl bg-purple-500/25 border border-purple-400/20 text-purple-300 flex items-center justify-center shrink-0 group-hover:scale-105 transition">
+                                    <i data-lucide="instagram" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[11px] text-skybrand-400 font-extrabold uppercase tracking-wider">INSTAGRAM</p>
+                                    <p class="font-extrabold text-lg text-white mt-0.5">@awanputihfoundation</p>
+                                </div>
+                            </a>
+
+                            <!-- Website -->
+                            <a href="https://awanputihpeduli.com" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/85 hover:bg-navy-800 border border-white/15 transition group">
+                                <div class="w-12 h-12 rounded-xl bg-skybrand-500/20 border border-skybrand-400/20 text-skybrand-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition">
+                                    <i data-lucide="globe" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[11px] text-skybrand-400 font-extrabold uppercase tracking-wider">WEBSITE</p>
+                                    <p class="font-extrabold text-lg text-white mt-0.5">awanputihpeduli.com</p>
+                                </div>
+                            </a>
+
+                            <!-- Address -->
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-navy-800/85 border border-white/15">
+                                <div class="w-12 h-12 rounded-xl bg-skybrand-500/20 border border-skybrand-400/20 text-skybrand-400 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[11px] text-skybrand-400 font-extrabold uppercase tracking-wider">ADDRESS</p>
+                                    <p class="font-bold text-sm sm:text-base text-white mt-0.5 leading-snug">
+                                        Jl. S.Parman, No. 21, Genuk Barat, Kabupaten Semarang
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 border-t border-white/15">
+                        <p class="text-sm sm:text-base italic text-slate-200 leading-relaxed">
+                            "To be an extension of God's hands of love to bless and restore the lives of the underprivileged in Indonesia."
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-950 text-slate-400 py-10 border-t border-white/10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+                <span class="font-bold text-white">Awan Putih Foundation</span>
+                <span>•</span>
+                <span>Yayasan Awan Putih Peduli</span>
+                <span>•</span>
+                <a href="https://awanputihpeduli.com" class="text-skybrand-400 hover:underline">awanputihpeduli.com</a>
+            </div>
+            <p class="text-xs text-slate-500 text-center sm:text-right">
+                SK KEMENKUMHAM RI NO. AHU-0008202.AH.01.04 TAHUN 2026 • © 2026 All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Copy Bank Account Number
+        function copyRekening() {
+            const rekNumber = document.getElementById('rek-number').innerText;
+            navigator.clipboard.writeText(rekNumber).then(() => {
+                const copyText = document.getElementById('copy-text');
+                copyText.innerText = 'Copied!';
+                setTimeout(() => {
+                    copyText.innerText = 'Copy Number';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
